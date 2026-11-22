@@ -12,7 +12,7 @@
   </url>
   <url>
     <loc>https://scalistic.io/artikel/</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -33,5 +33,23 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://scalistic.io/artikel/find-survey-respondents-beyond-your-network.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://scalistic.io/artikel/cara-mencari-responden-survei.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://scalistic.io/artikel/find-survey-respondents-beyond-your-network.html"/>
+  </url>
+  <url>
+    <loc>https://scalistic.io/artikel/low-survey-response-rate.html</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scalistic.io/artikel/low-survey-response-rate.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://scalistic.io/artikel/sulit-mendapatkan-responden.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scalistic.io/artikel/low-survey-response-rate.html"/>
+  </url>
+  <url>
+    <loc>https://scalistic.io/artikel/sulit-mendapatkan-responden.html</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scalistic.io/artikel/low-survey-response-rate.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://scalistic.io/artikel/sulit-mendapatkan-responden.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scalistic.io/artikel/low-survey-response-rate.html"/>
   </url>
 </urlset>
