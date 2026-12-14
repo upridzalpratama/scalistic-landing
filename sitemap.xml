@@ -12,7 +12,7 @@
   </url>
   <url>
     <loc>https://scalistic.io/artikel/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -87,5 +87,23 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://scalistic.io/artikel/survey-respondent-recruitment-strategy.html"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://scalistic.io/artikel/strategi-rekrutmen-responden.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://scalistic.io/artikel/survey-respondent-recruitment-strategy.html"/>
+  </url>
+  <url>
+    <loc>https://scalistic.io/artikel/survey-distribution-service.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scalistic.io/artikel/survey-distribution-service.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://scalistic.io/artikel/jasa-penyebaran-kuesioner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scalistic.io/artikel/survey-distribution-service.html"/>
+  </url>
+  <url>
+    <loc>https://scalistic.io/artikel/jasa-penyebaran-kuesioner.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://scalistic.io/artikel/survey-distribution-service.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://scalistic.io/artikel/jasa-penyebaran-kuesioner.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scalistic.io/artikel/survey-distribution-service.html"/>
   </url>
 </urlset>
